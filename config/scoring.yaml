@@ -1,0 +1,9 @@
+# Certainty bin thresholds and labels (locked)
+bins:
+  - {label: "No Shot",      min: 0.00, max: 0.00}
+  - {label: "Ghosted",      min: 0.00, max: 0.05, exclusive_max: true}
+  - {label: "Speculative",  min: 0.05, max: 0.25, exclusive_max: true}
+  - {label: "Linked",       min: 0.25, max: 0.50, exclusive_max: true}
+  - {label: "Advanced",     min: 0.51, max: 0.85, exclusive_max: true}
+  - {label: "Imminent",     min: 0.85, max: 0.95, exclusive_max: true}
+  - {label: "Confirmed",    min: 0.95, max: 1.00}

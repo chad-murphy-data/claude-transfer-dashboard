@@ -1,0 +1,92 @@
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- R ---
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+.Rproj.user/
+*.Rproj
+.Rprofile
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Logs / temp / archives ---
+*.log
+*.tmp
+*.temp
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# --- Node (if you add tooling later) ---
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+.next/
+.out/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-*.log*
+
+# --- Project-specific ---
+# Keep data folder for GitHub Actions, but exclude large raw files
+# data/  # Uncommenting this would hide all data
+data/raw/
+data/*.zip
+data/*.tar.gz
+tools/
+
+# Keep config examples/docs, ignore secrets/keys
+config/*.env
+config/.env
+config/.env.*
+config/*secret*
+config/*key*
+config/*credentials*
+!config/README.md
+
+# Root .env files (API keys, secrets)
+.env
+.env.*
+*.env
+
+# Root assets are treated as raw sources; deployable copies live under /site/
+assets/
+!assets/README.md
+
+# The public site is versioned (Netlify publishes /site)
+!site/
+# …but ignore any heavy/raw subfolders you might park inside site
+site/**/raw/
+site/**/originals/
+site/**/tmp/
+
+# Safety: sourcemaps or caches if a bundler shows up
+site/**/*.map
+.netlify/
+tmpclaude-*
+.claude/

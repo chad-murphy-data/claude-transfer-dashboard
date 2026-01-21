@@ -1,0 +1,232 @@
+original_club_name,canonical_club_name,normalized_club_name,had_2025_prefix
+Aldosivi,Aldosivi,aldosivi,True
+Argentinos Juniors,Argentinos Juniors,argentinos juniors,True
+Atlanta United,Atlanta United,atlanta united,True
+Atlético Mineiro,Atlético Mineiro,atletico mineiro,True
+Atlético Tucumán,Atlético Tucumán,atletico tucuman,True
+Austin FC,Austin FC,austin fc,True
+Bahia,Bahia,bahia,True
+Banfield,Banfield,banfield,True
+Barracas Central,Barracas Central,barracas central,True
+Belgrano,Belgrano,belgrano,True
+Boca Juniors,Boca Juniors,boca juniors,True
+Botafogo (RJ),Botafogo (RJ),botafogo (rj),True
+CF Montréal,CF Montréal,cf montreal,True
+Ceará,Ceará,ceara,True
+Central Córdoba–SdE,Central Córdoba–SdE,central cordobasde,True
+Charlotte FC,Charlotte FC,charlotte fc,True
+Chicago Fire,Chicago Fire,chicago fire,True
+Colorado Rapids,Colorado Rapids,colorado rapids,True
+Columbus Crew,Columbus Crew,columbus crew,True
+Corinthians,Corinthians,corinthians,True
+Cruzeiro,Cruzeiro,cruzeiro,True
+D.C. United,D.C. United,d.c. united,True
+Defensa y Justicia,Defensa y Justicia,defensa y justicia,True
+Deportivo Riestra,Deportivo Riestra,deportivo riestra,True
+Estudiantes–LP,Estudiantes–LP,estudianteslp,True
+FC Cincinnati,FC Cincinnati,fc cincinnati,True
+FC Dallas,FC Dallas,fc dallas,True
+Flamengo,Flamengo,flamengo,True
+Fluminense,Fluminense,fluminense,True
+Fortaleza,Fortaleza,fortaleza,True
+Gimnasia y Esgrima (LP),Gimnasia y Esgrima (LP),gimnasia y esgrima (lp),True
+Godoy Cruz,Godoy Cruz,godoy cruz,True
+Grêmio,Grêmio,gremio,True
+Houston Dynamo,Houston Dynamo,houston dynamo,True
+Huracán,Huracán,huracan,True
+Independiente,Independiente,independiente,True
+Independiente Rivadavia,Independiente Rivadavia,independiente rivadavia,True
+Instituto,Instituto,instituto,True
+Inter Miami,Inter Miami,inter miami,True
+Internacional,Internacional,internacional,True
+Juventude,Juventude,juventude,True
+LA Galaxy,LA Galaxy,la galaxy,True
+Lanús,Lanús,lanus,True
+Los Angeles FC,Los Angeles FC,los angeles fc,True
+Minnesota United,Minnesota United,minnesota united,True
+Mirassol,Mirassol,mirassol,True
+Nashville SC,Nashville SC,nashville sc,True
+New England Revolution,New England Revolution,new england revolution,True
+New York City FC,New York City FC,new york city fc,True
+New York Red Bulls,New York Red Bulls,new york red bulls,True
+Newell's Old Boys,Newell's Old Boys,newell's old boys,True
+Orlando City,Orlando City,orlando city,True
+Palmeiras,Palmeiras,palmeiras,True
+Philadelphia Union,Philadelphia Union,philadelphia union,True
+Platense,Platense,platense,True
+Portland Timbers,Portland Timbers,portland timbers,True
+Racing Club,Racing Club,racing club,True
+Real Salt Lake,Real Salt Lake,real salt lake,True
+Red Bull Bragantino,Red Bull Bragantino,red bull bragantino,True
+River Plate,River Plate,river plate,True
+Rosario Central,Rosario Central,rosario central,True
+San Diego FC,San Diego FC,san diego fc,True
+San Jose Earthquakes,San Jose Earthquakes,san jose earthquakes,True
+San Lorenzo,San Lorenzo,san lorenzo,True
+San Martín de San Juan,San Martín de San Juan,san martin de san juan,True
+Santos,Santos,santos,True
+Sarmiento,Sarmiento,sarmiento,True
+Seattle Sounders,Seattle Sounders,seattle sounders,True
+Sport Recife,Sport Recife,sport recife,True
+Sporting Kansas City,Sporting Kansas City,sporting kansas city,True
+St. Louis City,St. Louis City,st. louis city,True
+São Paulo,São Paulo,sao paulo,True
+Talleres,Talleres,talleres,True
+Tigre,Tigre,tigre,True
+Toronto FC,Toronto FC,toronto fc,True
+Unión,Unión,union,True
+Vancouver Whitecaps FC,Vancouver Whitecaps FC,vancouver whitecaps fc,True
+Vasco da Gama,Vasco da Gama,vasco da gama,True
+Vitória,Vitória,vitoria,True
+Vélez Sarsfield,Vélez Sarsfield,velez sarsfield,True
+AVS Futebol,AVS Futebol,avs futebol,False
+AZ Alkmaar,AZ Alkmaar,az alkmaar,False
+Adana Demirspor,Adana Demirspor,adana demirspor,False
+Ajax,Ajax,ajax,False
+Alanyaspor,Alanyaspor,alanyaspor,False
+Alavés,Alavés,alaves,False
+Almere City,Almere City,almere city,False
+Angers,Angers,angers,False
+Antalyaspor,Antalyaspor,antalyaspor,False
+Arouca,Arouca,arouca,False
+Arsenal,Arsenal,arsenal,False
+Aston Villa,Aston Villa,aston villa,False
+Atalanta,Atalanta,atalanta,False
+Athletic Club,Athletic Club,athletic club,False
+Atlético Madrid,Atlético Madrid,atletico madrid,False
+Augsburg,Augsburg,augsburg,False
+Auxerre,Auxerre,auxerre,False
+BB Bodrumspor,BB Bodrumspor,bb bodrumspor,False
+Barcelona,Barcelona,barcelona,False
+Bayer Leverkusen,Bayer Leverkusen,bayer leverkusen,False
+Bayern Munich,Bayern Munich,bayern munich,False
+Benfica,Benfica,benfica,False
+Beşiktaş,Beşiktaş,besiktas,False
+Boavista,Boavista,boavista,False
+Bochum,Bochum,bochum,False
+Bologna,Bologna,bologna,False
+Bournemouth,Bournemouth,bournemouth,False
+Braga,Braga,braga,False
+Brentford,Brentford,brentford,False
+Brest,Brest,brest,False
+Brighton & Hove Albion,Brighton & Hove Albion,brighton & hove albion,False
+Cagliari,Cagliari,cagliari,False
+Casa Pia,Casa Pia,casa pia,False
+Celta Vigo,Celta Vigo,celta vigo,False
+Chelsea,Chelsea,chelsea,False
+Como,Como,como,False
+Crystal Palace,Crystal Palace,crystal palace,False
+Dortmund,Dortmund,dortmund,False
+Eintracht Frankfurt,Eintracht Frankfurt,eintracht frankfurt,False
+Empoli,Empoli,empoli,False
+Espanyol,Espanyol,espanyol,False
+Estoril,Estoril,estoril,False
+Estrela,Estrela,estrela,False
+Everton,Everton,everton,False
+Eyüpspor,Eyüpspor,eyupspor,False
+Famalicão,Famalicão,famalicao,False
+Farense,Farense,farense,False
+Fenerbahçe,Fenerbahçe,fenerbahce,False
+Feyenoord,Feyenoord,feyenoord,False
+Fiorentina,Fiorentina,fiorentina,False
+Fortuna Sittard,Fortuna Sittard,fortuna sittard,False
+Freiburg,Freiburg,freiburg,False
+Fulham,Fulham,fulham,False
+Galatasaray,Galatasaray,galatasaray,False
+Gaziantep FK,Gaziantep FK,gaziantep fk,False
+Genoa,Genoa,genoa,False
+Getafe,Getafe,getafe,False
+Gil Vicente FC,Gil Vicente FC,gil vicente fc,False
+Girona,Girona,girona,False
+Go Ahead Eagles,Go Ahead Eagles,go ahead eagles,False
+Groningen,Groningen,groningen,False
+Göztepe,Göztepe,goztepe,False
+Hatayspor,Hatayspor,hatayspor,False
+Heerenveen,Heerenveen,heerenveen,False
+Heidenheim,Heidenheim,heidenheim,False
+Hellas Verona,Hellas Verona,hellas verona,False
+Heracles Almelo,Heracles Almelo,heracles almelo,False
+Hoffenheim,Hoffenheim,hoffenheim,False
+Holstein Kiel,Holstein Kiel,holstein kiel,False
+Internazionale,Internazionale,internazionale,False
+Ipswich Town,Ipswich Town,ipswich town,False
+Juventus,Juventus,juventus,False
+Kasımpaşa,Kasımpaşa,kasmpasa,False
+Kayserispor,Kayserispor,kayserispor,False
+Konyaspor,Konyaspor,konyaspor,False
+Las Palmas,Las Palmas,las palmas,False
+Lazio,Lazio,lazio,False
+Le Havre,Le Havre,le havre,False
+Lecce,Lecce,lecce,False
+Leganés,Leganés,leganes,False
+Leicester City,Leicester City,leicester city,False
+Lens,Lens,lens,False
+Lille,Lille,lille,False
+Liverpool,Liverpool,liverpool,False
+Lyon,Lyon,lyon,False
+Mainz 05,Mainz 05,mainz 05,False
+Mallorca,Mallorca,mallorca,False
+Manchester City,Manchester City,manchester city,False
+Manchester United,Manchester United,manchester united,False
+Marseille,Marseille,marseille,False
+Milan,Milan,milan,False
+Monaco,Monaco,monaco,False
+Montpellier,Montpellier,montpellier,False
+Monza,Monza,monza,False
+Moreirense,Moreirense,moreirense,False
+Mönchengladbach,Mönchengladbach,monchengladbach,False
+NAC Breda,NAC Breda,nac breda,False
+NEC Nijmegen,NEC Nijmegen,nec nijmegen,False
+Nacional,Nacional,nacional,False
+Nantes,Nantes,nantes,False
+Napoli,Napoli,napoli,False
+Newcastle United,Newcastle United,newcastle united,False
+Nice,Nice,nice,False
+Nottingham Forest,Nottingham Forest,nottingham forest,False
+Osasuna,Osasuna,osasuna,False
+PSV Eindhoven,PSV Eindhoven,psv eindhoven,False
+Paris Saint-Germain,Paris Saint-Germain,paris saint-germain,False
+Parma,Parma,parma,False
+Porto,Porto,porto,False
+RB Leipzig,RB Leipzig,rb leipzig,False
+RKC Waalwijk,RKC Waalwijk,rkc waalwijk,False
+Rayo Vallecano,Rayo Vallecano,rayo vallecano,False
+Real Betis,Real Betis,real betis,False
+Real Madrid,Real Madrid,real madrid,False
+Real Sociedad,Real Sociedad,real sociedad,False
+Reims,Reims,reims,False
+Rennes,Rennes,rennes,False
+Rio Ave,Rio Ave,rio ave,False
+Rizespor,Rizespor,rizespor,False
+Roma,Roma,roma,False
+Saint-Étienne,Saint-Étienne,saint-etienne,False
+Samsunspor,Samsunspor,samsunspor,False
+Santa Clara,Santa Clara,santa clara,False
+Sevilla,Sevilla,sevilla,False
+Sivasspor,Sivasspor,sivasspor,False
+Southampton,Southampton,southampton,False
+Sparta Rotterdam,Sparta Rotterdam,sparta rotterdam,False
+Sporting CP,Sporting CP,sporting cp,False
+St. Pauli,St. Pauli,st. pauli,False
+Strasbourg,Strasbourg,strasbourg,False
+Stuttgart,Stuttgart,stuttgart,False
+Torino,Torino,torino,False
+Tottenham Hotspur,Tottenham Hotspur,tottenham hotspur,False
+Toulouse,Toulouse,toulouse,False
+Trabzonspor,Trabzonspor,trabzonspor,False
+Twente,Twente,twente,False
+Udinese,Udinese,udinese,False
+Union Berlin,Union Berlin,union berlin,False
+Utrecht,Utrecht,utrecht,False
+Valencia,Valencia,valencia,False
+Valladolid,Valladolid,valladolid,False
+Venezia,Venezia,venezia,False
+Villarreal,Villarreal,villarreal,False
+Vitória Guimarães,Vitória Guimarães,vitoria guimaraes,False
+Werder Bremen,Werder Bremen,werder bremen,False
+West Ham United,West Ham United,west ham united,False
+Willem II,Willem II,willem ii,False
+Wolfsburg,Wolfsburg,wolfsburg,False
+Wolverhampton Wanderers,Wolverhampton Wanderers,wolverhampton wanderers,False
+Zwolle,Zwolle,zwolle,False
+İstanbul Başakşehir,İstanbul Başakşehir,istanbul basaksehir,False
